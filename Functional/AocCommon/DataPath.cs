@@ -1,6 +1,6 @@
 ﻿namespace AocCommon;
 
-public static class Utils
+public static class DataPath
 {
     public static string DataPathTemplate { get; set; } = "";
 

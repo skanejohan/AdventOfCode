@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\AocLib\AocLib.csproj" />
+  </ItemGroup>
+
 </Project>

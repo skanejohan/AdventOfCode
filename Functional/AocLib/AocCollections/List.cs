@@ -2,25 +2,24 @@
 
 public static class List
 {
-    public static List<T> Ordered<T>(List<T> list)
+    public static List<T> Ordered<T>(IEnumerable<T> list)
     {
         var sorted = new List<T>(list);
         sorted.Sort();
         return sorted;
     }
 
-    public static List<T3> Zip<T1, T2, T3>(List<T1> list1, List<T2> list2, Func<T1, T2, T3> f)
+    public static IEnumerable<T3> Zip<T1, T2, T3>(IEnumerable<T1> i1, IEnumerable<T2> i2, Func<T1, T2, T3> f)
     {
-        var result = new List<T3>();
-        var minLength = Math.Min(list1.Count, list2.Count);
-        for (int i = 0; i < minLength; i++)
+        using IEnumerator<T1> e1 = i1.GetEnumerator();
+        using IEnumerator<T2> e2 = i2.GetEnumerator();
+        while (e1.MoveNext() && e2.MoveNext())
         {
-            result.Add(f(list1[i], list2[i]));
+            yield return f(e1.Current, e2.Current);
         }
-        return result;
     }
 
-    public static long Sum(List<long> list)
+    public static long Sum(IEnumerable<long> list)
     {
         return list.Sum();
     }
