@@ -17,7 +17,7 @@ internal static class Day1
 
     internal static DataResult GetData()
     {
-        return DataReader.ReadData(Utils.GetDataPath(2024, 1), ProjectLine, ProjectResult);
+        return DataReader.ReadData(GetDataPath(2024, 1), ProjectLine, ProjectResult);
 
         static LineResult ProjectLine(string line)
         {

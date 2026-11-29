@@ -1,16 +1,8 @@
-﻿namespace Aoc2024;
+﻿using static AocLib.AocIO.File;
 
-internal static class Utils
-{
-    internal static string DataPathTemplate { get; set; } = "";
+namespace AocLib.AocUtil;
 
-    internal static string GetDataPath(int year, int day)
-    {
-        return DataPathTemplate.Replace("{Year}", year.ToString()).Replace("{Day}", day.ToString("D2"));
-    }
-}
-
-internal static class DataReader
+public static class DataReader
 {
     public static IEnumerable<Result<T>> ReadData<T>(string filePath, Func<string, Result<T>> lineProjector)
     {

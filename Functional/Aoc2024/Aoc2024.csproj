@@ -8,6 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\AocCommon\AocCommon.csproj" />
     <ProjectReference Include="..\AocLib\AocLib.csproj" />
   </ItemGroup>
 
