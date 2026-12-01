@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="Aoc2024/Aoc2024.csproj" />
+  <Project Path="Aoc2026/Aoc2026.csproj" Id="ae13708b-dc38-49b3-b60b-5e493e82040e" />
   <Project Path="AocCommon/AocCommon.csproj" />
   <Project Path="AocLib/AocLib.csproj" />
 </Solution>

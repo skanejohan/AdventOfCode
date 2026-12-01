@@ -9,6 +9,11 @@ public static class DataReader
         return CreateFile(filePath).ReadLines().Select(line => line.BindSafe(lineProjector));
     }
 
+    public static Result<IEnumerable<T>> ReadDataId<T>(string filePath, Func<string, Result<T>> lineProjector)
+    {
+        return ReadData(filePath, lineProjector, Result<IEnumerable<T>>.Ok);
+    }
+
     public static Result<T> ReadData<T, TL>(string filePath, Func<string, Result<TL>> lineProjector, Func<IEnumerable<TL>, Result<T>> resultProjector)
     {
         var lines = ReadData(filePath, lineProjector);

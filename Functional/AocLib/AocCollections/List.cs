@@ -23,4 +23,9 @@ public static class List
     {
         return list.Sum();
     }
+
+    public static long Product(IEnumerable<long> list)
+    {
+        return list.Aggregate(1L, (acc, x) => acc * x);
+    }
 }
