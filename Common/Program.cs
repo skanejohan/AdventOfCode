@@ -13,7 +13,8 @@
             //Runner2022.TestAll();
             //Runner2023.TestAll();
             //Runner2024.TestAll();
-            Runner2025.TestAll();
+            //Runner2025.TestAll();
+            Runner2026.TestAll();
         }
     }
 }

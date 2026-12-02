@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.1.32210.238
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Common", "Common\Common.csproj", "{59067EB2-38D2-431A-8BA2-947B0395F7C8}"
 EndProject
@@ -28,6 +28,8 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Y2023", "2023\Y2023.csproj", "{9CC8DDCE-BB71-4EF6-9C31-790FBD902683}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Y2025", "2025\Y2025.csproj", "{68D323BD-8393-91A7-9ADC-067ED6029C77}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Y2026", "2026\Y2026.csproj", "{0C3C33EB-26F3-4B25-B683-ED74788B96E5}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -87,6 +89,10 @@ Global
 		{68D323BD-8393-91A7-9ADC-067ED6029C77}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{68D323BD-8393-91A7-9ADC-067ED6029C77}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{68D323BD-8393-91A7-9ADC-067ED6029C77}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C3C33EB-26F3-4B25-B683-ED74788B96E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C3C33EB-26F3-4B25-B683-ED74788B96E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C3C33EB-26F3-4B25-B683-ED74788B96E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C3C33EB-26F3-4B25-B683-ED74788B96E5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
