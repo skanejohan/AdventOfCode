@@ -45,5 +45,25 @@ namespace CSharpLib.Extensions
             }
             return lcm;
         }
+
+        /// <summary>
+        /// Given e.g. (['#', '.', '#', '.', '.'], t = '#') returns 20 (binary 10100)
+        /// </summary>
+        public static int FromBits(this IEnumerable<char> chars, char t = '1')
+        {
+            var s = new string([.. chars.Select(c => c == t ? '1' : '0')]);
+            return Convert.ToInt32(s, 2);
+        }
+
+        /// <summary>
+        /// Given e.g. [2, 8] returns 20 (binary 10100)
+        /// </summary>
+        public static int FromBits(this IEnumerable<int> ints)
+        {
+            var result = 0;
+            ints.ToList().ForEach(i => result = result.WithBitSet(i));
+            return result;
+        }
+
     }
 }
