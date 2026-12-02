@@ -10,8 +10,8 @@ public static class Runner2026
         try
         {
             Console.WriteLine("Running tests for 2026");
-            //Verifier.Verify(1165, Y2026.Day01.Solver.Part1(), "day 01 part 1");
-            //Verifier.Verify(6496, Y2026.Day01.Solver.Part2(), "day 01 part 2");
+            Verifier.Verify(76923790, Y2026.Day01.Solver.Part1(), "day 01 part 1");
+            Verifier.Verify(117046800, Y2026.Day01.Solver.Part2(), "day 01 part 2");
             Verifier.Verify(3958, Y2026.Day02.Solver.Part1(), "day 02 part 1");
             Verifier.Verify(6511, Y2026.Day02.Solver.Part2(), "day 02 part 2");
             //Verifier.Verify(17100, Y2026.Day03.Solver.Part1(), "day 03 part 1");
