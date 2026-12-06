@@ -18,10 +18,10 @@ public static class Runner2026
             Verifier.Verify(912, Y2026.Day03.Solver.Part2(), "day 03 part 2");
             Verifier.Verify(7835, Y2026.Day04.Solver.Part1(), "day 04 part 1");
             Verifier.Verify(1832, Y2026.Day04.Solver.Part2(), "day 04 part 2");
-            //Verifier.Verify(23815, Y2026.Day05.Solver.Part1(), "day 05 part 1");
-            //Verifier.Verify(38437889, Y2026.Day05.Solver.Part2(), "day 05 part 2");
-            //Verifier.Verify(4405895212738, Y2026.Day06.Solver.Part1(), "day 06 part 1");
-            //Verifier.Verify(7450962489289, Y2026.Day06.Solver.Part2(), "day 06 part 2");
+            Verifier.Verify(23815, Y2026.Day05.Solver.Part1(), "day 05 part 1");
+            Verifier.Verify(38437889, Y2026.Day05.Solver.Part2(), "day 05 part 2");
+            Verifier.Verify(987, Y2026.Day06.Solver.Part1(), "day 06 part 1");
+            Verifier.Verify("31,53", Y2026.Day06.Solver.Part2(), "day 06 part 2");
             //Verifier.Verify(1717, Y2026.Day07.Solver.Part1(), "day 07 part 1");
             //Verifier.Verify(231507396180012, Y2026.Day07.Solver.Part2(), "day 07 part 2");
             //Verifier.Verify(66912, Y2026.Day08.Solver.Part1(), "day 08 part 1");
