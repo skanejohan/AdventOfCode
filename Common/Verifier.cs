@@ -2,13 +2,17 @@
 
 namespace AdventOfCode.Common
 {
+    class VerifierException(string s) : Exception(s)
+    {
+    }
+
     internal static class Verifier
     {
         public static void Verify(int expected, int actual, string at)
         {
             if (expected != actual)
             {
-                throw new Exception($"Expected {expected} but was {actual} at {at}");
+                throw new VerifierException($"Expected {expected} but was {actual} at {at}");
             }
         }
 
@@ -16,7 +20,7 @@ namespace AdventOfCode.Common
         {
             if (expected != actual)
             {
-                throw new Exception($"Expected {expected} but was {actual} at {at}");
+                throw new VerifierException($"Expected {expected} but was {actual} at {at}");
             }
         }
 
@@ -24,7 +28,7 @@ namespace AdventOfCode.Common
         {
             if (expected != actual)
             {
-                throw new Exception($"Expected {expected} but was {actual} at {at}");
+                throw new VerifierException($"Expected {expected} but was {actual} at {at}");
             }
         }
 
@@ -32,7 +36,7 @@ namespace AdventOfCode.Common
         {
             if (expected != actual)
             {
-                throw new Exception($"Expected {expected} but was {actual} at {at}");
+                throw new VerifierException($"Expected {expected} but was {actual} at {at}");
             }
         }
 
@@ -40,7 +44,7 @@ namespace AdventOfCode.Common
         {
             if (expected != actual)
             {
-                throw new Exception($"Expected {expected} but was {actual} at {at}");
+                throw new VerifierException($"Expected {expected} but was {actual} at {at}");
             }
         }
         
@@ -48,7 +52,7 @@ namespace AdventOfCode.Common
         {
             if (expected != actual)
             {
-                throw new Exception($"Expected {expected} but was {actual} at {at}");
+                throw new VerifierException($"Expected {expected} but was {actual} at {at}");
             }
         }
     }
